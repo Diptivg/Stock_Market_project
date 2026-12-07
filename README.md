@@ -84,3 +84,6 @@ Open `/admin/login`. Credentials are read from `.env` (`ADMIN_USERNAME`, `ADMIN_
 - **Package install fails:** use Python 3.11/3.12 and run `python -m pip install --upgrade pip`; install requirements again.
 - **No stock data:** check internet access and try another NSE symbol. The app will show when sample data is being used.
 - **Port 5000 busy:** change `app.run(port=5001)` at the bottom of `app.py`, then open port 5001.
+
+
+If you found StockVision AI Web-based application useful or insightful, please consider giving this repository a ⭐ Star on GitHub!
