@@ -1,4 +1,4 @@
-# StockVision AI — Indian Stock Market Research Platform
+# StockVision AI Web-based application — Indian Stock Market Research Platform
 
 A Flask + SQLite research application for Indian equities (NSE symbols use `.NS`, BSE symbols use `.BO`). It includes market dashboard, historical stock analysis, ML forecasting, stock comparison, model evaluation, CSV/PDF reports and a protected admin panel.
 
